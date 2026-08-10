@@ -1,0 +1,19 @@
+{
+  "name": "case-prep-buddy-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "Rule-based WhatsApp case-interview prep bot (Scenario A) with a Gemini-powered dynamic scoring/interviewer layer (Scenario B), for the Product Management chatbot assignment.",
+  "main": "src/webserver.js",
+  "scripts": {
+    "start": "node src/webserver.js",
+    "start:whatsapp": "node src/server.js",
+    "test": "node test/bot.test.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}
